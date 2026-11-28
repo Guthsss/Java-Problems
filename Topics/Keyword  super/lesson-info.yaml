@@ -3,3 +3,10 @@ content:
   - Keyword  super
   - Employees
   - Fix the non-compiled hierarchy
+  - Inheritance and constructor usage in pet namespace
+  - Inheriting shapes with constructors
+  - When the keyword cannot be used
+  - When the keyword is used
+  - Calling parent class constructor in derived class
+  - Accessing constructors of a base class
+  - Statements
